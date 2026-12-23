@@ -1,0 +1,14 @@
+# 3028 Round Lake Rd, Zellwood, FL 32798: Home Value & Facts
+
+> 3028 Round Lake Rd, Zellwood, FL 32798 is a 988 sq ft single-family home built in 1980. Its assessed value is $185,760.
+
+## At a glance
+
+1. When was 3028 Round Lake Rd built? It was built in 1980.
+2. What ZIP code is 3028 Round Lake Rd in? ZIP code 32798, in Orange County.
+3. 3028 Round Lake Rd, Zellwood, FL 32798 is a 988 sq ft single-family home built in 1980. Its assessed value is $185,760.
+4. How much is 3028 Round Lake Rd worth? Its assessed value is $185,760. The price it sells for can be different.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/home/3028-round-lake-rd-zellwood-fl-32798](https://www.aptologia.com/us/home/3028-round-lake-rd-zellwood-fl-32798)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
